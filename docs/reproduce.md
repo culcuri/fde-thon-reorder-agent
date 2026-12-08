@@ -1,9 +1,9 @@
 # 데모 재현
 
-에이전트 구현은 팀 저장소(https://github.com/yunsulee2/fde-hackathon)에 있습니다. 아래 명령은 그 저장소의 `participant-kit/starter`에서 실행합니다. 서버에는 아무것도 보내지 않습니다.
+아래 명령은 이 저장소의 `agent/` 폴더에서 실행합니다(Node 18+). 서버에는 아무것도 보내지 않습니다.
 
 ```bash
-node agent.mjs dry <입력 파일>   # 운영 로그의 서류 한 줄을 넣은 입력 파일
+node agent.mjs dry handle-input-sample.json   # 견본 입력으로 양식 검사
 node feze-samples.test.mjs       # 새 공장 패킹리스트와 CS 재분류 견본 시험
 ```
 
