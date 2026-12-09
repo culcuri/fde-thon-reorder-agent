@@ -6,10 +6,10 @@ Project write-up from the FDEthon #1 final (December 5, 2026). In an operating s
 
 ## At a glance
 
-- **Problem:** each department looked at different numbers, so reorder decisions and approvals ran late. Customers could not buy the items that were selling, and the company was left discounting stock that arrived late.
-- **Root cause:** the 13 reorders of the 25FW season took 13.6 days on average from request to approval, twice the 7-day policy default. The factory shipped 9 of the 12 shipped orders on the due date. The time was lost inside the company, not at the factory.
-- **Result** (final figures, 2026-12-05 16:15): operating profit rose from KRW 289M with no changes to KRW 975M, an increase of KRW 686M.
-- **Not achieved:** the result fell KRW 425M short of the KRW 1.4B goal, and the stockout-day and leftover-inventory sub-goals were also missed.
+- Problem: each department looked at different numbers, so reorder decisions and approvals ran late. Customers could not buy the items that were selling, and the company was left discounting stock that arrived late.
+- Root cause: the 13 reorders of the 25FW season took 13.6 days on average from request to approval, twice the 7-day policy default. The factory shipped 9 of the 12 shipped orders on the due date. The delay came from inside the company.
+- Result (final figures, 2026-12-05 16:15): operating profit rose from KRW 289M with no changes to KRW 975M, an increase of KRW 686M.
+- Not achieved: the result fell KRW 425M short of the KRW 1.4B goal, and the stockout-day and leftover-inventory sub-goals were also missed.
 
 ## Documents
 
@@ -28,6 +28,6 @@ Final deck: https://feze-strata-deck.vercel.app/
 
 ## Role and sources
 
-- This is a three-person team result, not a solo achievement.
+- This is a three-person team result.
 - Yeil Chae wrote the documents in this repository, owned the final presentation (problem definition, KPI structure and deck) and co-wrote the operations agent code with teammates. Commits in the original team repository were pushed from a teammate's account.
 - STRATA is a fictional company built for the event, and all figures are simulation values.
