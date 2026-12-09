@@ -1,5 +1,21 @@
 # 회의를 기다리지 않는 리오더
 
+## English summary
+
+**Reorders that don't wait for meetings.** Project write-up from the FDEthon #1 final (December 5, 2026). In an operating simulation of STRATA, a fictional fashion company, for its 26FW season, team FEZE (three people) changed reorder decisions so they no longer wait for meetings and sign-offs, and left behind an operations agent.
+
+- **Problem:** each department looked at different numbers, so reorder decisions and approvals ran late. Customers could not buy the items that were selling, and the company was left discounting stock that arrived late.
+- **Root cause:** the 13 reorders of the 25FW season took 13.6 days on average from request to approval, twice the 7-day policy default. The factory shipped 9 of the 12 shipped orders on the due date. The time was lost inside the company, not at the factory.
+- **Result** (final figures, 2026-12-05 16:15): operating profit rose from KRW 289M with no changes to KRW 975M, an increase of KRW 686M.
+- **Not achieved:** the result fell KRW 425M short of the KRW 1.4B goal, and the stockout-day and leftover-inventory sub-goals were also missed.
+- **Code:** [agent/](agent) holds the operations agent (`feze.mjs` decision rules, `agent.mjs` runner), and [docs/runbook.json](docs/runbook.json) holds the operating thresholds.
+- **Role:** this is a three-person team result, not a solo achievement. Yeil Chae wrote the documents in this repository, owned the final presentation (problem definition, KPI structure and deck) and co-wrote the operations agent code with teammates. Commits in the original team repository were pushed from a teammate's account.
+- STRATA is a fictional company built for the event, and all figures are simulation values. The detailed documents in `docs/` are written in Korean.
+
+Final deck: https://feze-strata-deck.vercel.app/
+
+---
+
 FDEthon #1 결선(2026-12-05) 프로젝트 정리. 가상 패션 회사 STRATA의 26FW 시즌 운영 시뮬레이션에서, 팀 FEZE(3인)가 리오더 결정이 회의와 결재를 기다리지 않도록 바꾸고 운영 에이전트를 남겼습니다.
 
 ## 한눈에 보기
@@ -25,5 +41,5 @@ FDEthon #1 결선(2026-12-05) 프로젝트 정리. 가상 패션 회사 STRATA�
 ## 역할과 출처
 
 - 3인 팀 결과이며 한 사람의 단독 성과가 아닙니다.
-- 이 저장소의 문서는 채예일이 정리했습니다. 담당은 결선 발표(문제 정의, KPI 구조, 발표 자료)입니다.
+- 이 저장소의 문서는 채예일이 정리했습니다. 담당은 결선 발표(문제 정의, KPI 구조, 발표 자료)이고, 운영 에이전트 코드는 팀원들과 함께 작성했습니다. 팀 원본 저장소의 커밋은 팀원 계정으로 올라가 있습니다.
 - STRATA는 행사용 가상 회사이고, 수치는 시뮬레이션 값입니다.
